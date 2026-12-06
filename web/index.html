@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="My Medical History — personal health records backed by Google Drive.">
+
+  <!--
+    REQUIRED for Google Sign-In on web: replace PASTE_YOUR_FULL_WEB_CLIENT_ID_HERE
+    with the OAuth 2.0 Web client ID from your Google Cloud project
+    (APIs & Services > Credentials), pasted EXACTLY as shown in the console —
+    it already ends in .apps.googleusercontent.com, so do not add any suffix.
+    See docs/SETUP_GOOGLE_DRIVE.md.
+  -->
+  <meta name="google-signin-client_id" content="293458808476-0lqf8d9l5vnu3gu3c1b7o859s2ar0670.apps.googleusercontent.com">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="medical_history_app">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>medical_history_app</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

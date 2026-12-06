@@ -1,0 +1,20 @@
+# Self-contained analysis options (no package:flutter_lints dependency).
+analyzer:
+  language:
+    strict-casts: true
+  errors:
+    invalid_annotation_target: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - prefer_final_fields
+    - avoid_print
+    - sized_box_for_whitespace

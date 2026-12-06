@@ -1,0 +1,47 @@
+name: medical_history_app
+description: My Medical History - a calm, sage-green personal health companion with Google Drive persistence.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Google Drive persistence
+  google_sign_in: ^7.0.0
+  google_sign_in_web: ^1.1.0 # direct import for the web GIS button
+  googleapis: ^14.0.0
+  http: ^1.2.0
+  # Files, storage, launching
+  file_picker: ^8.0.0
+  path_provider: ^2.1.0
+  shared_preferences: ^2.3.0
+  url_launcher: ^6.3.0
+  open_filex: ^4.4.0
+  # Utilities
+  uuid: ^4.5.0
+  intl: ^0.20.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-ExtraBold.ttf
+          weight: 800
